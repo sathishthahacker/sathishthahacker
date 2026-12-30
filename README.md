@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/sathish-profile.jpg"
-       width="220"
-       alt="Sathishkumar Profile Photo"/>
+ <img src="./sathish-profile.jpg"
+     width="220"
+     alt="Sathishkumar"/>
   <h1 style="color:#00ff41;">SATHISHKUMAR</h1>
   <h3>Cyber Security Enthusiast | Cloud Engineer</h3>
   <p>
