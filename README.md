@@ -1,4 +1,14 @@
 <div align="center">
+  <img src="./assets/sathish-profile.jpg"
+       width="220"
+       alt="Sathishkumar Profile Photo"/>
+  <h1 style="color:#00ff41;">SATHISHKUMAR</h1>
+  <h3>Cyber Security Enthusiast | Cloud Engineer</h3>
+  <p>
+    Securing Systems • Exploring Cloud • Building Projects
+  </p>
+</div>
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=200&section=header&text=SATHISHTHAHACKER&fontSize=38&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=Cyber%20Security%20%7C%20Cloud%20Engineering&descAlignY=55&descSize=16" width="100%"/>
 
