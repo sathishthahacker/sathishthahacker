@@ -36,7 +36,7 @@
 </p>
 
 <details>
-  <summary><code>[+] View plain-text summary</code></summary>
+  <summary><code>[+] about me</code></summary>
   <br/>
   I am a final-year <strong>B.E. Cyber Security</strong> student passionate about cybersecurity, cloud computing, network security, and technology.
 
@@ -142,15 +142,14 @@
       <img src="./assets/btn-linkedin.svg" width="210" alt="LinkedIn: sathish-kumar-s-322006sv" />
     </a>
     &nbsp;&nbsp;
-    <!-- TODO: Replace your.email@example.com with your real email address -->
-    <a href="mailto:your.email@example.com">
-      <img src="./assets/btn-email.svg" width="210" alt="Email placeholder" />
+    <a href="mailto:svsathishkumar585@gmail.com">
+      <img src="./assets/btn-email.svg" width="210" alt="Email: svsathishkumar585@gmail.com" />
     </a>
   </p>
   <p>
     <sub>
       <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sathish-kumar-s-322006sv/"><code>sathish-kumar-s-322006sv</code></a> &nbsp;|&nbsp;
-      <strong>Email:</strong> <code>[Add your email address]</code>
+      <strong>Email:</strong> <a href="mailto:svsathishkumar585@gmail.com"><code>svsathishkumar585@gmail.com</code></a>
     </sub>
   </p>
 </div>
