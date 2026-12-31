@@ -84,11 +84,15 @@
 </p>
 
 <p align="center">
-  <img src="./assets/card-ids.svg" width="100%" alt="AI-Powered Intrusion Detection System — Signature-based and anomaly-based detection" />
+  <a href="https://github.com/sathishthahacker/AI-Powered-IDS">
+    <img src="./assets/card-ids.svg" width="100%" alt="AI-Powered Intrusion Detection System — Signature-based and anomaly-based detection (In Development)" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./assets/card-cloud.svg" width="100%" alt="Secure Cloud-Based File Storage — AWS S3, IAM and encryption" />
+  <a href="https://github.com/sathishthahacker/Secure-Cloud-File-Storage">
+    <img src="./assets/card-cloud.svg" width="100%" alt="Secure Cloud-Based File Storage — AWS S3, IAM and encryption (In Development)" />
+  </a>
 </p>
 
 <p align="center">
