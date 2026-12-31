@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 218" width="960" height="218" role="img" aria-label="Technical Skills: Python, Java, AWS, Azure, Linux, Kali Linux, Git, GitHub, Networking, Cyber Security">
+  <defs>
+    <filter id="sGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .m { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", "Courier New", monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="214" rx="10" fill="#020804" stroke="#00FF41" stroke-opacity="0.6" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <text x="26" y="30" class="m" font-size="12" fill="#00FF41" letter-spacing="1.5" filter="url(#sGlow)">&gt; TECH_STACK // ARSENAL</text>
+  <line x1="242" y1="26" x2="934" y2="26" stroke="#00FF41" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="934" y="30" text-anchor="end" class="m" font-size="10.5" fill="#4ADE80" opacity="0.8">10 MODULES LOADED</text>
+
+  <!-- Row 1: 5 badges -->
+  <!-- 1. Python -->
+  <g transform="translate(26, 48)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Code brackets icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sGlow)">
+      <path d="M8 3 L3 12 L8 21"/>
+      <path d="M16 3 L21 12 L16 21"/>
+      <line x1="13" y1="4" x2="11" y2="20"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="14" font-weight="700" fill="#EAFFEF">Python</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">SCRIPTING</text>
+  </g>
+
+  <!-- 2. Java -->
+  <g transform="translate(210, 48)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Cup icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sGlow)">
+      <path d="M4 10 H16 V15 A5 5 0 0 1 11 20 H9 A5 5 0 0 1 4 15 Z"/>
+      <path d="M16 11 H18.5 A2.5 2.5 0 0 1 18.5 16 H16"/>
+      <path d="M8 3 C8 5 6 5 6 7"/>
+      <path d="M12 3 C12 5 10 5 10 7"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="14" font-weight="700" fill="#EAFFEF">Java</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">LANGUAGE</text>
+  </g>
+
+  <!-- 3. AWS -->
+  <g transform="translate(394, 48)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Cloud icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sGlow)">
+      <path d="M6.5 18 H18 A4 4 0 0 0 17.5 10 A5.5 5.5 0 0 0 7 8.5 A4.5 4.5 0 0 0 6.5 18 Z"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="14" font-weight="700" fill="#EAFFEF">AWS</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">CLOUD</text>
+  </g>
+
+  <!-- 4. Azure -->
+  <g transform="translate(578, 48)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Cloud triangle/node icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sGlow)">
+      <polygon points="12,3 3,19 9,19 12,13 15,19 21,19"/>
+      <line x1="8" y1="15" x2="18" y2="15"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="14" font-weight="700" fill="#EAFFEF">Azure</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">CLOUD</text>
+  </g>
+
+  <!-- 5. Linux -->
+  <g transform="translate(762, 48)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Terminal prompt icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sGlow)">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <polyline points="6 9 10 12 6 15"/>
+      <line x1="12" y1="15" x2="17" y2="15"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="14" font-weight="700" fill="#EAFFEF">Linux</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">OS / ADMIN</text>
+  </g>
+
+  <!-- Row 2: 5 badges -->
+  <!-- 6. Kali Linux -->
+  <g transform="translate(26, 130)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Crosshair / target icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" filter="url(#sGlow)">
+      <circle cx="12" cy="12" r="7"/>
+      <circle cx="12" cy="12" r="2"/>
+      <line x1="12" y1="2" x2="12" y2="6"/>
+      <line x1="12" y1="18" x2="12" y2="22"/>
+      <line x1="2" y1="12" x2="6" y2="12"/>
+      <line x1="18" y1="12" x2="22" y2="12"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="13.5" font-weight="700" fill="#EAFFEF">Kali Linux</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">SEC TOOLS</text>
+  </g>
+
+  <!-- 7. Git -->
+  <g transform="translate(210, 130)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Branch icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" filter="url(#sGlow)">
+      <circle cx="7" cy="6" r="2.5"/>
+      <circle cx="17" cy="8" r="2.5"/>
+      <circle cx="7" cy="18" r="2.5"/>
+      <line x1="7" y1="8.5" x2="7" y2="15.5"/>
+      <path d="M17 10.5 C17 14 7 12.5 7 15.5"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="14" font-weight="700" fill="#EAFFEF">Git</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">VCS</text>
+  </g>
+
+  <!-- 8. GitHub -->
+  <g transform="translate(394, 130)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Repo icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sGlow)">
+      <path d="M5 4 H19 V19 H5 Z"/>
+      <line x1="9" y1="4" x2="9" y2="19"/>
+      <line x1="12.5" y1="9" x2="16" y2="9"/>
+      <line x1="12.5" y1="13" x2="16" y2="13"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="14" font-weight="700" fill="#EAFFEF">GitHub</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">PLATFORM</text>
+  </g>
+
+  <!-- 9. Networking -->
+  <g transform="translate(578, 130)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Network nodes icon -->
+    <g transform="translate(22, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" filter="url(#sGlow)">
+      <circle cx="12" cy="5" r="2.5"/>
+      <circle cx="5" cy="18" r="2.5"/>
+      <circle cx="19" cy="18" r="2.5"/>
+      <line x1="10.8" y1="7.2" x2="6.2" y2="15.8"/>
+      <line x1="13.2" y1="7.2" x2="17.8" y2="15.8"/>
+      <line x1="7.5" y1="18" x2="16.5" y2="18"/>
+    </g>
+    <text x="58" y="34" class="m" font-size="13.5" font-weight="700" fill="#EAFFEF">Networking</text>
+    <text x="58" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">PROTOCOLS</text>
+  </g>
+
+  <!-- 10. Cyber Security -->
+  <g transform="translate(762, 130)">
+    <rect width="170" height="68" rx="8" fill="#001206" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="170" height="3" rx="1.5" fill="#00FF41" opacity="0.85"/>
+    <!-- Shield icon -->
+    <g transform="translate(18, 22)" stroke="#00FF41" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sGlow)">
+      <path d="M12 2.5 L4.5 6 V12 C4.5 16.5 7.7 20 12 21.5 C16.3 20 19.5 16.5 19.5 12 V6 Z"/>
+      <polyline points="9 12 11.2 14.2 15.2 9.8"/>
+    </g>
+    <text x="50" y="34" class="m" font-size="12" font-weight="700" fill="#EAFFEF">Cyber Security</text>
+    <text x="50" y="51" class="m" font-size="10" fill="#5CE182" letter-spacing="0.8">SECURITY</text>
+  </g>
+</svg>

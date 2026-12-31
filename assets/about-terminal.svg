@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 286" width="960" height="286" role="img" aria-label="About Sathishkumar - Final-year B.E. Cyber Security Student">
+  <defs>
+    <filter id="aGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#021408"/>
+      <stop offset="50%" stop-color="#04220D"/>
+      <stop offset="100%" stop-color="#021408"/>
+    </linearGradient>
+    <style>
+      .m { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", "Courier New", monospace; }
+      .s { font-family: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="2" y="2" width="956" height="282" rx="10" fill="#020804" stroke="#00FF41" stroke-opacity="0.65" stroke-width="1.4"/>
+
+  <!-- Terminal Header -->
+  <rect x="2" y="2" width="956" height="36" rx="10" fill="url(#topBar)"/>
+  <rect x="2" y="24" width="956" height="14" fill="url(#topBar)"/>
+  <line x1="2" y1="38" x2="958" y2="38" stroke="#00FF41" stroke-opacity="0.3" stroke-width="1"/>
+  <circle cx="22" cy="20" r="4.5" fill="#00FF41" opacity="0.9"/>
+  <circle cx="38" cy="20" r="4.5" fill="#00FF41" opacity="0.45"/>
+  <circle cx="54" cy="20" r="4.5" fill="#00FF41" opacity="0.2"/>
+  <text x="72" y="24" class="m" font-size="12" fill="#8DFFA8">cat /home/sathishthahacker/about.md</text>
+  <text x="936" y="24" text-anchor="end" class="m" font-size="11" fill="#00FF41" opacity="0.75">[READ-ONLY]</text>
+
+  <!-- Bio lines -->
+  <text x="30" y="70" class="m" font-size="13.5" fill="#00FF41" filter="url(#aGlow)">$ whoami</text>
+  <text x="30" y="96" class="s" font-size="15.5" fill="#E6FFEC">I am a final-year <tspan fill="#00FF41" font-weight="600">B.E. Cyber Security</tspan> student passionate about cybersecurity,</text>
+  <text x="30" y="119" class="s" font-size="15.5" fill="#E6FFEC">cloud computing, network security, and technology.</text>
+
+  <!-- Section label -->
+  <text x="30" y="152" class="m" font-size="12" fill="#4ADE80" letter-spacing="1.4">&gt; CORE FOCUS AREAS</text>
+  <line x1="196" y1="148" x2="930" y2="148" stroke="#00FF41" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- 2x3 Focus Cards -->
+  <!-- Row 1 -->
+  <g transform="translate(30, 168)">
+    <rect width="286" height="44" rx="6" fill="#001407" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="44" rx="2" fill="#00FF41"/>
+    <text x="18" y="27" class="m" font-size="13.5" font-weight="600" fill="#E6FFEC">01  Cyber Security</text>
+  </g>
+  <g transform="translate(337, 168)">
+    <rect width="286" height="44" rx="6" fill="#001407" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="44" rx="2" fill="#00FF41"/>
+    <text x="18" y="27" class="m" font-size="13.5" font-weight="600" fill="#E6FFEC">02  AWS Cloud Computing</text>
+  </g>
+  <g transform="translate(644, 168)">
+    <rect width="286" height="44" rx="6" fill="#001407" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="44" rx="2" fill="#00FF41"/>
+    <text x="18" y="27" class="m" font-size="13.5" font-weight="600" fill="#E6FFEC">03  Linux Administration</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(30, 224)">
+    <rect width="286" height="44" rx="6" fill="#001407" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="44" rx="2" fill="#00FF41"/>
+    <text x="18" y="27" class="m" font-size="13.5" font-weight="600" fill="#E6FFEC">04  Python and Java</text>
+  </g>
+  <g transform="translate(337, 224)">
+    <rect width="286" height="44" rx="6" fill="#001407" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="44" rx="2" fill="#00FF41"/>
+    <text x="18" y="27" class="m" font-size="13.5" font-weight="600" fill="#E6FFEC">05  Network Security</text>
+  </g>
+  <g transform="translate(644, 224)">
+    <rect width="286" height="44" rx="6" fill="#001407" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="44" rx="2" fill="#00FF41"/>
+    <text x="18" y="27" class="m" font-size="13.5" font-weight="600" fill="#E6FFEC">06  Digital Forensics</text>
+  </g>
+</svg>
